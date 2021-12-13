@@ -16,7 +16,7 @@
 
 <br>
 
-### Установка Miratalk.
+### Установка Mirotalk.
     Откройте терминал и последовательно ведите следующие команды:
 * `$ sudo cp app/src/config.template.js app/src/config.js` - Копирование файл docker-compose.template.yml в файл docker-compose.yml и при необходимости 
  его редактирование.
