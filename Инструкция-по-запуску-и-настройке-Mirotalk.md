@@ -18,13 +18,15 @@
 
 ### Установка Mirotalk.
 
-   Откройте терминал и последовательно ведите следующие команды:
+     Откройте терминал и последовательно ведите следующие команды:
+ Копирование данных:
 * `$ sudo cp app/src/config.template.js app/src/config.js` - Копирование app/src/config.template.js в app/src/config.js и при необходимости 
  его редактирование.
 * `$ sudo cp docker-compose.template.yml docker-compose.yml` - Копирование файл docker-compose.template.yml в файл docker-compose.yml и при необходимости 
  его редактирование.
 
- Создание или перестройка служб:
+   
+    Создание или перестройка служб:
 * `$ sudo docker-compose build` - Создание контейнеров.
 * `$ sudo docker-compose up` - Запуск контерйнеров.
 * `$ sudo docker-compose down` - Остановка и удаление ресурсов.
