@@ -26,9 +26,13 @@
 * `$ sudo docker-compose down` - Остановка и удаление ресурсов.
 
 
-***
 
 <br>
+
 ### Запуск Mirotalk.
+
 * Открыть (_https://localhost:3010_) в браузере
+
+***
+
 <br>
